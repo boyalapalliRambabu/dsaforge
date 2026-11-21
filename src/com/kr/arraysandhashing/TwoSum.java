@@ -5,7 +5,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class TwoSum {
-
+//	from this problem what is core idea i am learning what was is uses case for real time
 	public static void main(String[] args) {
 
 		int[] nums = { 2, 7, 11, 15 };
@@ -19,6 +19,12 @@ public class TwoSum {
 		int res1[] = solution1(nums, target);
 		System.out.println(Arrays.toString(res1));
 	}
+
+//	1. Core idea: HashMap + Complement
+//	The main idea is:
+//	Instead of searching for the second number repeatedly, remember the numbers you have already visited and look up the required number in a HashMap.
+//	The formula is:
+//	complement = target - currentNumber
 
 	private static int[] solution1(int[] nums, int target) {
 

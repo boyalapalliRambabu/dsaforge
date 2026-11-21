@@ -28,6 +28,9 @@ public class BestTimeToBuy {
 	}
 
 	private static int solution(int[] arr) {
+		if (arr == null || arr.length < 2) {
+			return 0;
+		}
 		int profit = 0;
 		for (int i = 0; i < arr.length; i++) {
 			for (int j = i + 1; j < arr.length; j++) {
