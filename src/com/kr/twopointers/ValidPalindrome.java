@@ -1,4 +1,4 @@
-package com.kr.twopointers;
+ package com.kr.twopointers;
 
 public class ValidPalindrome {
 
@@ -35,7 +35,7 @@ public class ValidPalindrome {
 			right--;
 		}
 
-		return true;
+		return true; 
 	}
 
 	private static boolean solution(String str) {
